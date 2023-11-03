@@ -7,3 +7,5 @@ Belangrijkste punten:
 - Hoe ziet je lijst er uit als je het boek bewaart (op het hartje klikt)?
  
 <img width="500" src="https://github.com/EBok1/all-human-accessible-website/assets/144004887/c25b4e1d-ac99-4971-a085-85403706b1c4)">
+
+nieuw: grote tekst inklappen 
